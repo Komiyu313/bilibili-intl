@@ -12,7 +12,7 @@ DOMAIN,api.biliapi.net,REJECT,pre-matching,extended-matching
 DOMAIN,app.biliapi.net,REJECT,pre-matching,extended-matching
 DOMAIN,grpc.biliapi.net,REJECT,pre-matching
 DOMAIN,httpdns.bilivideo.com,REJECT,pre-matching
-DOMAIN,dns.google,REJECT,pre-matching
+DOMAIN,dns.google,REJECT,pre-matching,extended-matching
 URL-REGEX,^http:\/\/(?:[0-9.]+|\[[0-9a-fA-F:]+\])\/191607\/,REJECT
 URL-REGEX,^https?:\/\/[^\/]+\.(?:bilivideo\.com|akamaized\.net)\/ssaxcode\/,REJECT
 URL-REGEX,^https?:\/\/i[0-9]\.hdslb\.com\/bfs\/sycp,REJECT
